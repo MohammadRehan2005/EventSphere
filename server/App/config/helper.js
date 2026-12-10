@@ -11,6 +11,10 @@ const transporter = nodemailer.createTransport({
     user: process.env.EMAIL,
     pass: process.env.PASS,    
   },
+  family: 4,
+  tls: {
+    rejectUnauthorized: false
+  }
 });
 
 module.exports = { transporter };
